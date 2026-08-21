@@ -25,6 +25,5 @@ The evaluation is conducted on the daily closing prices of **Tata Consultancy Se
 - `predictions_vs_actuals.png`: The consolidated sequence-to-scalar extrapolations on the untouched 20% test baseline.
 - Individual `<model>_predictions.png` charts isolate algorithm reaction velocities to sharp market inversions.
 
-## Research Context
-Author: **Eslavath Nandini**  
+## Research Context 
 Course: **Intro to Machine Learning EE5180**
